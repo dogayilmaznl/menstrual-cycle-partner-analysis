@@ -68,14 +68,17 @@ Additional exploration includes:
 ## How to Run
 
 1. Clone the repository
+
 git clone https://github.com/dogayilmaznl/menstrual-cycle-partner-analysis.git
 
 
 2. Install dependencies
+
 pip install pandas numpy matplotlib seaborn jupyter
 
 
 3. Run the notebook
+
 jupyter notebook notebooks/menstrual_cycle_dataEDA-1.ipynb
 
 
